@@ -1,34 +1,68 @@
 # Customer Revenue & Retention Analytics Engine
 
-## 📌 Project Overview
+## 📌 Overview
 This project demonstrates advanced SQL-based business analytics on an e-commerce dataset. 
-It includes revenue analysis, customer lifetime value (CLV), RFM metrics, cohort analysis, and revenue contribution insights.
+It focuses on revenue analysis, customer retention, cohort performance, and revenue contribution insights.
 
-## 🛠 Database Design
-- Relational schema with primary and foreign keys
-- Normalized structure (Customers, Products, Orders, Order_Items)
+---
+
+## 🗄 Database Schema
+The database follows a normalized relational structure:
+
+- Customers
+- Products
+- Orders
+- Order_Items
+
+Primary and foreign key constraints ensure referential integrity.
+
+---
 
 ## 📊 Key Analytics Performed
+
 - Total & Monthly Revenue Analysis
 - Repeat Customer Rate
 - Customer Lifetime Value (CLV)
+- RFM Metrics (Recency, Frequency, Monetary)
 - Revenue Ranking using Window Functions
 - Cohort Revenue Analysis
-- Revenue Contribution %
+- Revenue Contribution Percentage
 
-## 🧠 Business Insights
-- Revenue concentration among top customers
-- Identification of high-value customer segments
-- Cohort-based revenue comparison
+---
 
-## ⚙️ Tech Stack
+## 📈 Key Business Insights
+
+- Total Revenue: ₹486,000
+- Top Customer: Amit Sharma (40.74% revenue contribution)
+- Repeat Customer Rate: 20%
+- Highest Revenue Cohort: January 2023
+- Revenue concentration among top 2 customers
+
+---
+
+## 🛠 Tech Stack
+
 - MySQL
 - Advanced SQL
 - Window Functions
-- Aggregations & Subqueries
-- Data Modeling
+- Subqueries & Aggregations
+- Relational Data Modeling
+
+---
 
 ## 🚀 How To Run
-1. Run `schema.sql`
-2. Run `data_inserts.sql`
-3. Run `analytics_queries.sql`
+
+1. Execute `schema.sql`
+2. Execute `data_inserts.sql`
+3. Execute `analytics_queries.sql`
+
+---
+
+## 📂 Project Structure
+
+customer-revenue-retention-analytics/
+│
+├── schema.sql
+├── data_inserts.sql
+├── analytics_queries.sql
+└── README.md
