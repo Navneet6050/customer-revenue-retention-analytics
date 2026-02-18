@@ -60,9 +60,12 @@ Primary and foreign key constraints ensure referential integrity.
 
 ## 📂 Project Structure
 
+```
 customer-revenue-retention-analytics/
 │
 ├── schema.sql
 ├── data_inserts.sql
 ├── analytics_queries.sql
 └── README.md
+```
+
